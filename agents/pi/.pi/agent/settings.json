@@ -9,7 +9,7 @@
     "npm:@tintinweb/pi-subagents",
     "npm:@tintinweb/pi-tasks"
   ],
-  "lastChangelogVersion": "1.6.1",
+  "lastChangelogVersion": "1.7.0",
   "theme": "dark",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
@@ -27,15 +27,11 @@
     "reserveTokens": 16384,
     "keepRecentTokens": 20000
   },
-  "defaultTools": [
-    "+codemode"
-  ],
-  "extensions": [
-    "-builtin:mcp"
-  ],
+  "defaultTools": ["+codemode"],
+  "extensions": ["-builtin:mcp"],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "44.0.2",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0",
     "{\"source\":\"npm:pi-herdr-agents\",\"scope\":\"user\"}": "3.7.2",
     "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
     "{\"source\":\"npm:@tintinweb/pi-tasks\",\"scope\":\"user\"}": "0.9.1"
