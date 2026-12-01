@@ -23,10 +23,10 @@ disabledProviders:
   - apple
   - local
 display:
-  hideToolActivity: false
   subagentLivePreviw: true
   pinnedAgents: full
   shimmer: disabled
+  toolActivity: detailed
 tui:
   tight: false
 colorBlindMode: false
@@ -36,3 +36,4 @@ update:
   auto: false
 task:
   perCallModel: "on"
+hideThinkingBlock: false
