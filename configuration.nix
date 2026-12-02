@@ -118,6 +118,7 @@
       "spotify"
       "obsidian"
       "visual-studio-code"
+      "zen"
     ];
   };
 }
