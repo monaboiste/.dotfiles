@@ -1,7 +1,7 @@
 modelRoles:
   default: litellm/fireworks/glm-5p3:high
-  slow: litellm/claude-opus-5-5:high
-  smol: litellm/claude-haiku-5-5:high
+  slow: litellm/bedrock/claude-opus-5-5:high
+  smol: litellm/bedrock/claude-haiku-5-5:high
   task: litellm/bedrock/openai.gpt-6.2-sol
 symbolPreset: nerd
 composer:
