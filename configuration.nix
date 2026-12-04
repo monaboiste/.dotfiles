@@ -84,6 +84,7 @@
       "herdr"
       "imagemagick"
       "jq"
+      "k6"
       "llama.cpp"
       "mermaid-cli"
       "neovim"
