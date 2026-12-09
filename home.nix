@@ -59,7 +59,7 @@ in
     "rumdl/rumdl.toml".source = symlink "${dotfiles}/.config/rumdl/rumdl.toml";
     "starship.toml".source = symlink "${dotfiles}/.config/starship.toml";
     "rtk/config.toml".source = symlink "${dotfiles}/.config/rtk/config.toml";
-    "llama/models.ini".source = symlink "${dotfiles}/.config/llama/models.ini";
+    "llama.cpp/config.ini".source = symlink "${dotfiles}/.config/llama.cpp/config.ini";
   }
   // (recursiveSymlink ".config/superfile" "superfile")
   // (recursiveSymlink ".config/nvim" "nvim")
