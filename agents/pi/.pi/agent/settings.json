@@ -9,7 +9,7 @@
     "npm:@tintinweb/pi-subagents",
     "npm:@tintinweb/pi-tasks"
   ],
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "theme": "dark",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
@@ -27,13 +27,15 @@
     "reserveTokens": 16384,
     "keepRecentTokens": 20000
   },
-  "defaultTools": ["+codemode"],
+  "defaultTools": [
+    "+codemode"
+  ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.1",
     "{\"source\":\"npm:pi-herdr-agents\",\"scope\":\"user\"}": "3.7.2",
     "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
     "{\"source\":\"npm:@tintinweb/pi-tasks\",\"scope\":\"user\"}": "0.9.1",
-    "{\"source\":\"npm:pi-advisor-flow\",\"scope\":\"project\"}": "0.18.0"
+    "{\"source\":\"npm:pi-advisor-flow\",\"scope\":\"project\"}": "0.18.1"
   }
 }
