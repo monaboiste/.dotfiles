@@ -52,6 +52,20 @@ pick.setup({
 require("mini.extra").setup()
 require("mini.visits").setup()
 
+local function pick_filetype()
+  local buf = vim.api.nvim_get_current_buf()
+  pick.start({
+    source = {
+      name = "Filetypes",
+      items = vim.fn.getcompletion("", "filetype"),
+      choose = function(item)
+        vim.bo[buf].filetype = item
+      end,
+    },
+  })
+end
+vim.api.nvim_create_user_command("PickFiletype", pick_filetype, {})
+
 -- "What to press next" overlay
 local miniclue = require("mini.clue")
 miniclue.setup({
