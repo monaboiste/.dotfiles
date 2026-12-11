@@ -1,1 +1,4 @@
-{ "tui.input.newLine": ["shift+enter"] }
+{
+  "tui.input.newLine": ["shift+enter"],
+  "tui.altScreen.search": "ctrl+f"
+}
