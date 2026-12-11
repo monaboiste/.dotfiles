@@ -54,6 +54,7 @@ in
   xdg.configFile = {
     "fsh/catppuccin-mocha.ini".source = symlink "${dotfiles}/.config/fsh/catppuccin-mocha.ini";
     "ghostty/config".source = symlink "${dotfiles}/.config/ghostty/config";
+    "rex/init.lua".source = symlink "${dotfiles}/.config/rex/init.lua";
     "git/settings".source = symlink "${dotfiles}/.config/git/settings";
     "herdr/config.toml".source = symlink "${dotfiles}/.config/herdr/config.toml";
     "rumdl/rumdl.toml".source = symlink "${dotfiles}/.config/rumdl/rumdl.toml";
