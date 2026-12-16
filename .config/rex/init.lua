@@ -25,7 +25,6 @@ rex.bind(leader .. ">x", "pane.close")
 rex.bind(leader .. ">[", "pane.copy_mode.enter")
 rex.bind(leader .. ">" .. leader, "pane.send_key", { key = "ctrl+space" })
 rex.bind("cmd+'", "pane.split", { direction = "right" })
-rex.bind("alt+cmd+5", "pane.split", { direction = "down" })
 rex.bind("shift+up", "client.scroll.lines", { count = -15 })
 rex.bind("shift+down", "client.scroll.lines", { count = 15 })
 
