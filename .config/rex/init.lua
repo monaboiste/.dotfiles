@@ -27,8 +27,10 @@ rex.bind("alt+cmd+5", "pane.split", { direction = "down" })
 rex.bind("shift+up", "client.scroll.lines", { count = -15 })
 rex.bind("shift+down", "client.scroll.lines", { count = 15 })
 
+rex.bind(leader .. ">z", "pane.zoom")
+
 rex.mode("resize", { exclusive = true })
-rex.bind(leader .. ">z", "client.mode.enter", { name = "resize" })
+rex.bind(leader .. ">r", "client.mode.enter", { name = "resize" })
 rex.bind("resize/left", "pane.resize", { direction = "left" })
 rex.bind("resize/down", "pane.resize", { direction = "down" })
 rex.bind("resize/up", "pane.resize", { direction = "up" })
