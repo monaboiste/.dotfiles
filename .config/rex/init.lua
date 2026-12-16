@@ -3,6 +3,7 @@ local leader = "ctrl+space"
 rex.bind(leader .. ">b", "client.sidebar.toggle")
 rex.bind("cmd+k", "com.superlogical.terminal.clear")
 rex.bind("shift+cmd+k", "session.switch")
+rex.bind(leader .. ">space", "session.switch")
 rex.bind(leader .. ">shift+t", "session.new")
 rex.bind(leader .. ">shift+x", "session.close")
 rex.bind(leader .. ">shift+,", "session.rename")
