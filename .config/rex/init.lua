@@ -1,3 +1,5 @@
+---@diagnostic disable: undefined-global
+
 local leader = "ctrl+space"
 
 rex.bind(leader .. ">b", "client.sidebar.toggle")
